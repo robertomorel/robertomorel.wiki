@@ -127,7 +127,7 @@ Congratz!!! At this point you should be good to go 🚀
 
 <hr>
 
-## Tutorials
+## Docs
 
 - [WSL 2](https://docs.microsoft.com/en-us/windows/wsl/about)
 - [WSL2 Docker Quickstart](https://github.com/codeedu/wsl2-docker-quickstart) 

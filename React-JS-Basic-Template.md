@@ -286,6 +286,7 @@ module.exports = {
 
 ---------------
 _*In the end of this section, your "package.json" file should be like this:*_
+
 <i>Not necessarily with the same versions</i> 😅
 ```js
 {

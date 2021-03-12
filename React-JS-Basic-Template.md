@@ -345,6 +345,8 @@ Congratz!!! At this point you should be good to go 🚀
 ## Docs
 
 - [React JS](https://pt-br.reactjs.org/) 
+- [Babel](https://babeljs.io/docs/en/)
+- [Webpack](https://webpack.js.org/)
 
 ## About me
 

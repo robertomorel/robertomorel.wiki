@@ -336,7 +336,9 @@ Babel and Webpack are both open source tools. It seems that Webpack with 49.5K G
 <br />
 <div align="center">
 <i>LET ME KNOW IF YOU UNDERSTOOD IT ALL, OK?!</i>😉
-[Click to check this whole project out](https://github.com/robertomorel/react-environment)
+<a href="https://github.com/robertomorel/react-environment">
+Click to check this whole project out
+</a>
 </div>
 
 <br />

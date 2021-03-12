@@ -33,7 +33,7 @@ Click [here](https://reactjs.org/docs/getting-started.html) and follow the offic
 - Open VSCode from it
 
 #### 2. Create the "package.json" file
-- Run the commands below in the terminal
+- Run the command below in the terminal
 ```sh
 yarn init -y
 ```
@@ -63,7 +63,7 @@ yarn init -y
 - This command will add the prop "dependencies.react-dom" in the "package.json" file
 
 #### 4. Create the "src" folder
-- This folder will where’ll put all code of the app
+- This folder is where’ll put all code of the app
 
 #### 5. Create the "public" folder
 - To put all public files, such as "index.html", "favicon.ico", "robot.txt", etc

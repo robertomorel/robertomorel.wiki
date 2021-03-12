@@ -148,13 +148,13 @@ render(<App />, document.getElementById('root'))
 
 ## [Babel](https://babeljs.io/docs/en/)
 Babel is a toolchain that is mainly used to convert ECMAScript 2015+ code into a backwards compatible version of JavaScript in current and older browsers or environments. Here are the main things Babel can do for you:
-    >Transform syntax
+    > Transform syntax
 
-    >Used to convert the code recognized by any old/or new web browser
+    > Used to convert the code recognized by any old/or new web browser
 
-    >Polyfill features that are missing in your target environment (through @babel/polyfill)
+    > Polyfill features that are missing in your target environment (through @babel/polyfill)
 
-    >Source code transformations (codemods)
+    > Source code transformations (codemods)
 
 #### 1. Installing the packages
 - Run the code below in the terminal
@@ -181,11 +181,11 @@ module.exports = {
 
 ## [Webpack](https://webpack.js.org/)
 At its core, webpack is a static module bundler for modern JavaScript applications. When webpack processes your application, it internally builds a dependency graph which maps every module your project needs and generates one or more bundles.
-    >This file stipulates a series of configurations to tell the application how it must treat any different type of file imported by the JS codes (loaders), like .json, .sass, .cjs, etc
+    > This file stipulates a series of configurations to tell the application how it must treat any different type of file imported by the JS codes (loaders), like .json, .sass, .cjs, etc
 
-    >Transform all imported files to be readable for the browsers
+    > Transform all imported files to be readable for the browsers
 
-    >Work side by side with "Babel"
+    > Work side by side with "Babel"
 
 #### 1. NODE_ENV - Environment File
 - On Windows

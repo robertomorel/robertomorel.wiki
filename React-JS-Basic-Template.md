@@ -162,12 +162,13 @@ Babel is a toolchain that is mainly used to convert ECMAScript 2015+ code into a
 ```sh
 yarn add @babel/core @babel/cli @babel/preset-env @babel/preset-react babel-loader -D
 ```
-- Babel Code: babel library ✔️
-- Babel CLI: is to execute babel on a command line ✔️
-    - Ex: run `yarn babel -h`
-- Babel/Preset Env: is to identify the application environment to convert the code the best way as possible ✔️
-- Babel/Preset React: is to make the JS files understand HTML commands inside it ✔️
-- Babel Loader: integration between babel and webpack ✔️
+
+    ✔️ Babel Code: babel library 
+    ✔️ Babel CLI: is to execute babel on a command line 
+        - Ex: run `yarn babel -h`
+    ✔️ Babel/Preset Env: is to identify the application environment to convert the code the best way as possible 
+    ✔️ Babel/Preset React: is to make the JS files understand HTML commands inside it 
+    ✔️ Babel Loader: integration between babel and webpack 
 
 #### 2. Create the "babel.config.js" file
 - Insert the code below
@@ -206,10 +207,11 @@ At its core, webpack is a static module bundler for modern JavaScript applicatio
 ```sh
 yarn add webpack webpack-cli webpack-dev-server html-webpack-plugin -D
 ```
-- Webpack: babel library ✔️ 
-- Webpack CLI: is to execute webpack on a command line ✔️  
-- HTML Webpack Plugin: is to inform the template that will be used to generate the HTML ✔️
-- Webpack Dev Server: is to create a hot-reload and make the "webpack" observe all changes done in the public "folder" ✔️
+
+    ✔️ Webpack: babel library  
+    ✔️ Webpack CLI: is to execute webpack on a command line   
+    ✔️ HTML Webpack Plugin: is to inform the template that will be used to generate the HTML
+    ✔️ Webpack Dev Server: is to create a hot-reload and make the "webpack" observe all changes done in the public "folder" 
 
 ```sh
 yarn add style-loader css-loader -D

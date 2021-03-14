@@ -223,11 +223,18 @@ yarn add node-sass sass-loader -D
 ```
 - Loader to make the webpack decode .sass|scss files
 
+```sh
+yarn add -D @pmmmwh/react-refresh-webpack-plugin react-refresh
+```
+- Webpack plugin to enable "Fast Refresh" (also previously known as Hot Reloading) for React components.
+- Click [here](https://github.com/pmmmwh/react-refresh-webpack-plugin/) to know more!
+
 #### 3. Create the "webpack.config.js" file
 - Insert the code below
 ```js
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+const ReactRefreshWebpackPlugin = require('@pmmmwh/react-refresh-webpack-plugin');
 
 const isDevelopment = process.env.NODE_ENV !== 'production';
 
@@ -246,14 +253,17 @@ module.exports = {
     resolve: {
         extensions: ['.js', '.jsx'],
     },
+
     plugins: [
+        isDevelopment && new ReactRefreshWebpackPlugin(),
         new HtmlWebpackPlugin({
             template: path.resolve(__dirname, 'public', 'index.html')
         })
-    ],
+    ].filter(Boolean),
 
     devServer: {
-        contentBase: path.resolve(__dirname, 'public')
+        contentBase: path.resolve(__dirname, 'public'),
+        hot: true,
     },
 
     module: {
@@ -262,7 +272,12 @@ module.exports = {
                 test: /\.(js|jsx)$/, 
                 exclude: /node_modules/,
                 use: {
-                    loader: 'babel-loader'
+                    loader: 'babel-loader',
+                    options: {
+                        plugins: [
+                            isDevelopment && require.resolve('react-refresh/babel')
+                        ].filter(Boolean)
+                    }
                 }
             },
             {
